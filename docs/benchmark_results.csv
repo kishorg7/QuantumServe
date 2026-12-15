@@ -1,0 +1,10 @@
+scenario,trial,seed,classical_meals,quantum_meals,classical_distance_km,quantum_distance_km,classical_time_seconds,quantum_time_seconds,quantum_solution_found,meal_recovery_quality_percent,valid_samples_percent,matched_optimum
+Baseline Scenario,1,42,130,130,11,11,0.0009426999999959662,5.012436600000001,True,100.0,72.45,True
+Baseline Scenario,2,43,130,130,11,11,0.0007911000000149215,4.605250099999921,True,100.0,36.4,True
+Baseline Scenario,3,44,130,130,11,11,0.0007233999999698426,4.845356600000059,True,100.0,36.85,True
+Reduced Food Supply,1,42,125,125,11,11,0.0007975999999416672,4.1442071999999825,True,100.0,42.8,True
+Reduced Food Supply,2,43,125,125,11,11,0.0007186000000274362,4.963394899999912,True,100.0,37.29,True
+Reduced Food Supply,3,44,125,125,11,11,0.0008052000000589032,4.700116900000012,True,100.0,73.82,True
+Strict Transportation Deadline,1,42,90,90,7,7,0.0006107999997766456,4.723845100000062,True,100.0,66.37,True
+Strict Transportation Deadline,2,43,90,90,7,7,0.000594699999965087,3.8257284000001164,True,100.0,66.48,True
+Strict Transportation Deadline,3,44,90,90,7,7,0.0006980999999086634,4.216688100000056,True,100.0,67.03,True

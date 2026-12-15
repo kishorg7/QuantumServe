@@ -1,0 +1,54 @@
+
+{
+  "scenario_name": "Bengaluru Food Redistribution",
+  "donors": [
+    {
+      "id": "D1",
+      "name": "Restaurant A",
+      "food_type": "Vegetarian meals",
+      "meals": 40,
+      "pickup_deadline_minutes": 90
+    },
+    {
+      "id": "D2",
+      "name": "Wedding Hall B",
+      "food_type": "Vegetarian meals",
+      "meals": 60,
+      "pickup_deadline_minutes": 60
+    },
+    {
+      "id": "D3",
+      "name": "College Canteen C",
+      "food_type": "Vegetarian meals",
+      "meals": 30,
+      "pickup_deadline_minutes": 120
+    }
+  ],
+  "recipients": [
+    {
+      "id": "R1",
+      "name": "NGO A",
+      "demand": 60
+    },
+    {
+      "id": "R2",
+      "name": "Shelter B",
+      "demand": 50
+    },
+    {
+      "id": "R3",
+      "name": "Community Kitchen C",
+      "demand": 40
+    }
+  ],
+  "distance_matrix_km": [
+    [2, 6, 4],
+    [5, 3, 8],
+    [7, 2, 5]
+  ],
+  "travel_time_matrix_minutes": [
+    [10, 25, 18],
+    [20, 15, 35],
+    [30, 10, 22]
+  ]
+}
